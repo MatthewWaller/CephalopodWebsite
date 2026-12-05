@@ -8,9 +8,9 @@ export const C_NAME = "Chronk"
 export const C_FULL_NAME = "Timer, Clock, Alarm: Chronk"
 
 // Prices as set up in RevenueCat. Change these, the terms and the app together.
-export const C_PLUS_PRICE = "$5.99 per month"
+export const C_PLUS_PRICE = "$6.99 per month"
 export const C_PLUS_TOKENS = 350
-export const C_STARTER_TOKENS = 100
+export const C_STARTER_TOKENS = 200
 // What each person gets when an invite is accepted (functions/invites.js in the Chronk repo).
 export const C_INVITE_TOKENS = 50
 
