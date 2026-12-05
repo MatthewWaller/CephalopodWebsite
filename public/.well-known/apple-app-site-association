@@ -14,6 +14,13 @@
           { "/": "/rambler/journaling-suggestion", "comment": "Rambler: Journaling Suggestions notifications" },
           { "/": "/rambler/journaling-suggestion/*", "comment": "Rambler: Journaling Suggestions notifications" }
         ]
+      },
+      {
+        "appIDs": ["QBL739225X.com.Cephalopod.Chronk"],
+        "components": [
+          { "/": "/chronk/invite", "comment": "Chronk invites" },
+          { "/": "/chronk/invite/*", "comment": "Chronk invites" }
+        ]
       }
     ]
   }
