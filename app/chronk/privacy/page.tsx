@@ -8,6 +8,9 @@
 //   server (functions/index.js) to the AI provider (Anthropic today; the app's own text names no
 //   provider, so one can be swapped). The server stores none of that; it logs the
 //   account ID, usage counts and tokens charged.
+// - While the app is off screen, Studio sends the face's code and the photos it uses to our server
+//   (functions/render.js), which draws it and returns pictures and layout measurements. Nothing is
+//   stored; it logs the account ID, how many pictures were asked for and how long it took.
 // - The support email fields come from App/Account/Support.swift.
 // To confirm before publishing: Anthropic's current data-use and retention terms, and Firebase's
 // sign-in log retention.
@@ -19,7 +22,7 @@ const mail = `mailto:${CONTACT_EMAIL}`
 
 export default function ChronkPrivacyPage() {
   return (
-    <ChronkPage title="Privacy" accent="Policy" subtitle="Effective December 4, 2026">
+    <ChronkPage title="Privacy" accent="Policy" subtitle="Effective December 5, 2026">
       <section className="space-y-4">
         <p>
           This policy explains how the iPhone and iPad app Chronk (listed on the App Store as “Timer, Clock, Alarm:
@@ -96,6 +99,12 @@ export default function ChronkPrivacyPage() {
           <A href="https://www.anthropic.com/legal/commercial-terms">commercial terms</A>, which say it does not use
           it to train its models. Anthropic may keep requests for a limited time for safety and to prevent abuse. See
           the <A href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</A>.
+        </p>
+        <p>
+          While Chronk is off your screen, your device can’t draw a face to check it. So Studio can keep working, the
+          app sends the face’s code, and any photos used in it, to our server, which draws it and sends back pictures
+          and measurements. Our server does not keep the face, the photos or the pictures. It records only your
+          account ID and how long the drawing took.
         </p>
         <p>
           Photos you attach are also saved on your device with the face, so the face can show them. Please don’t send
