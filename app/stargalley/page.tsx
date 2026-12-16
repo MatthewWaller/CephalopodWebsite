@@ -25,9 +25,9 @@ const beats = [
   {
     n: "3",
     title: "Roll with your crew",
-    body: "Take a squad space expedition together: catalogue creatures, chart regions and face the boss.",
+    body: "Set out on a space expedition together: discover creatures, chart regions, and build up your ship.",
     img: "/stargalley/reveal.jpg",
-    alt: "The squad dice roll: four crewmates’ dice add up to 29, against 15 needed.",
+    alt: "The crew’s dice roll: four crewmates’ dice add up to 29, against 15 needed.",
   },
 ]
 
@@ -35,7 +35,7 @@ const promises = [
   { icon: Dices, title: "What you eat never moves the dice.", body: "Showing up does. Calories, macros and your weight never change a roll." },
   { icon: Gift, title: "Every campaign is free.", body: "Premium never touches the dice, and no region is locked behind it." },
   { icon: HeartPulse, title: "Health data stays on your device.", body: "Meals, weight and Apple Health values are never uploaded." },
-  { icon: Users, title: "Squads up to 10.", body: "Androids fill the empty seats, so you can set out with a crew of one." },
+  { icon: Users, title: "Crews of up to 10.", body: "Androids fill the empty seats, so you can set out with a crew of one." },
 ]
 
 const premium = ["No ads", "Snap a photo to log a meal", "Describe meals in plain words", "Macros", "Insights"]
@@ -63,7 +63,7 @@ export default function StarGalleyHomePage() {
             <p className="text-xl md:text-2xl text-foreground mb-4">{SG_PITCH}</p>
             <p className="text-lg font-semibold text-secondary mb-4">{SG_TAGLINE}</p>
             <p className="text-lg text-muted-foreground">
-              Log meals privately on your iPhone, check in each day, and roll dice with your squad on a space expedition.
+              Log meals privately on your iPhone, check in each day, and roll dice with your crew on a space expedition.
             </p>
             <div className="mt-8 flex flex-col items-center md:items-start gap-3">
               {LIVE ? (

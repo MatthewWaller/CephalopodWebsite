@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 
 const title = "Join my Star Galley crew"
-const description = "You've been invited to a squad space expedition. Open Star Galley and enter the invite code to take a seat."
+const description = "A friend saved you a seat on their crew's space expedition. Get Star Galley and take your seat."
 
 export const metadata: Metadata = {
   title,
