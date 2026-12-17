@@ -26,9 +26,6 @@ export default function StarGalleySupportPage() {
           Email <A href={mail}>{CONTACT_EMAIL}</A>. The quickest way is from the app: Settings › About › Contact Us
           opens an email with your app version and device details already filled in, which helps us answer faster.
         </p>
-        <p>
-          To appeal a moderation decision, go to Settings › Account › My Reports, or email us with the report ID.
-        </p>
       </Section>
 
       <Section title="Subscriptions">
@@ -57,19 +54,19 @@ export default function StarGalleySupportPage() {
         <Faq question="Do I need an account?">
           <p>
             No. Logging meals, weighing in and tracking progress all work without one, and that data stays on your
-            iPhone. You only need an account to join a squad and go on expeditions.
+            iPhone. You only need an account to join a crew and go on expeditions.
           </p>
         </Faq>
         <Faq question="How do I delete my account?">
           <p>
             In the app, go to Settings › Account › Delete Account and confirm. This deletes your profile and user data,
-            releases your username, and removes you from your squads. Squads you created where you were the only human
-            are deleted; if other members remain, the squad passes to one of them. If the app asks you to sign in again
+            releases your name, and removes you from your crews. Crews you created where you were the only human are
+            deleted; if other members remain, the crew passes to one of them. If the app asks you to sign in again
             first, that’s a security check: sign in and try again.
           </p>
           <p>
-            Your past chat messages stay in the squad but are anonymized: they show as “Deleted player”, with no link to
-            your account. Moderation records are kept with your user ID replaced by “deleted-account”.
+            Phrases you sent stay in the crew’s chat but are anonymized: they show as from “Deleted player”, with no link
+            to your account.
           </p>
           <p>
             Your meals and weigh-ins stay on your iPhone, because they were never uploaded. They remain there until you
@@ -80,23 +77,30 @@ export default function StarGalleySupportPage() {
         </Faq>
       </Section>
 
-      <Section title="Squads and the game">
-        <Faq question="How do squads and invites work?">
+      <Section title="Crews and the game">
+        <Faq question="How do crews and invites work?">
           <p>
-            A squad is a crew of up to 10 friends who go on expeditions together. Start one from the Squad tab, then tap
-            Create Invite Code. Friends can scan the QR code, tap the link you share, or type the code in Join with
-            Invite Code. Squads are invite-only, and you can be in more than one: a single daily check-in counts for all
-            of them.
+            A crew is up to 10 friends who go on expeditions together. Start one from the Crew tab and invite friends
+            with the link or QR code it gives you. Friends tap the link, scan the code, or choose Join a Friend’s Crew
+            and enter the code. Crews are invite-only, and you can be in more than one: a single daily check-in counts
+            for all of them.
           </p>
           <p>
             Joining shares only whether you checked in each day. Your food and weight stay private unless you choose
-            to share them, squad by squad, in that squad’s share settings.
+            to share them, crew by crew, in that crew’s share settings.
+          </p>
+        </Faq>
+        <Faq question="Why can’t I type my own name or messages?">
+          <p>
+            So that nobody can send anyone else unkind words. Names are two words from the app’s list and a number, crew
+            names are two words, and crew chat is a set of ready-made phrases and emoji, with cheers for crewmates who
+            checked in. You can change your name in Settings, and a captain can rename the crew on its page.
           </p>
         </Faq>
         <Faq question="Who are the androids?">
           <p>
             The androids (IRIS, ECHO and ONYX) are robot crewmates who fill empty seats, so you can start an expedition
-            on your own. They followed Ges out of the war and roll their share of dice every day. As friends join, they
+            on your own. They roll their share of dice every day. As friends join, they
             take the androids’ seats; if your crew drops below four, the androids step back in.
           </p>
         </Faq>
@@ -108,7 +112,7 @@ export default function StarGalleySupportPage() {
           </p>
           <p>
             A game that rewarded eating less would push people to under-report or under-eat. We want you to log
-            honestly, including the hard days, and still help your crew. A big dinner never costs your squad a roll.
+            honestly, including the hard days, and still help your crew. A big dinner never costs your crew a roll.
           </p>
         </Faq>
       </Section>
@@ -123,8 +127,8 @@ export default function StarGalleySupportPage() {
           <p>
             The app reads weight, height, steps, energy and workouts, and writes the weigh-ins and meals you log. Your
             Health data stays on your iPhone: your weight and other Health values are never uploaded or shared with your
-            squad. One exception: a weigh-in imported from Apple Health counts toward the squad weigh-in bonus, and only
-            a yes-or-no “weighed in that day” leaves your device. Shared squad weight stats use only weigh-ins you entered
+            crew. One exception: a weigh-in imported from Apple Health counts toward the crew weigh-in bonus, and only
+            a yes-or-no “weighed in that day” leaves your device. Shared crew weight stats use only weigh-ins you entered
             in the app.
           </p>
         </Faq>
@@ -137,15 +141,11 @@ export default function StarGalleySupportPage() {
       </Section>
 
       <Section title="Safety">
-        <Faq question="How do I report or block a player?">
+        <Faq question="Can someone send me something unkind?">
           <p>
-            In squad chat, touch and hold a message, then choose Report or Block User. You can also report or block a
-            player from their entry in the squad’s member list, and report a whole squad from the squad’s page.
-          </p>
-          <p>
-            A person reviews every report, and you can follow yours in Settings › Account › My Reports. Manage the
-            people you’ve blocked in Settings › Account › Blocked Players. If someone is in danger, contact your local
-            emergency services first.
+            No. Players can only use names and phrases built into the app, so there is nothing to report and nobody to
+            block. If a crew isn’t right for you, leave it from the crew’s page; a captain can also remove a member. If
+            something else is wrong, email us. If someone is in danger, contact your local emergency services first.
           </p>
         </Faq>
       </Section>

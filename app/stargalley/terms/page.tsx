@@ -10,7 +10,7 @@ export default function StarGalleyTermsPage() {
       accent="Use"
       subtitle={
         <>
-          Effective November 5, 2026
+          Effective December 16, 2026
         </>
       }
     >
@@ -57,17 +57,16 @@ export default function StarGalleyTermsPage() {
           We grant you a personal, non-exclusive, non-transferable, revocable license to use the App on Apple devices
           that you own or control, as the App Store usage rules allow. You may not copy, modify, reverse-engineer,
           resell or redistribute the App, interfere with its servers, use bots or scripts to play, or try to get around
-          its security or moderation. We and our licensors own the App, its story, characters, art and other content,
+          its security. We and our licensors own the App, its story, characters, art and other content,
           and all rights not granted here are reserved.
         </p>
       </Section>
 
       <Section title="Your account">
         <p>
-          The food tracker works without an account. Squads and expeditions need one. Keep your password secret and
+          The food tracker works without an account. Crews and expeditions need one. Keep your password secret and
           tell us at <A href={mail}>{CONTACT_EMAIL}</A> if you think someone else has used your account. You are
-          responsible for what happens under it. Usernames must follow the conduct rules below, and we may reclaim or
-          change a username that breaks them or impersonates someone.
+          responsible for what happens under it. Your name in the game is made from words in the App’s list.
         </p>
         <p>
           You can delete your account at any time in Settings › Account › Delete Account.
@@ -126,48 +125,23 @@ export default function StarGalleyTermsPage() {
         </p>
       </Section>
 
-      <Section title="Squads, chat and your content">
+      <Section title="Crews and chat">
         <p>
-          You are responsible for what you post: usernames, bios, squad names and chat messages (your “Content”). You
-          keep ownership of your Content. You give us a worldwide, royalty-free license to store, display and transmit
-          it to the members of your squads, and to review and moderate it, for as long as we need to run the App.
-        </p>
-        <Sub>Zero tolerance for objectionable content</Sub>
-        <p>
-          We do not tolerate objectionable content or abusive users. Do not post or send anything that:
-        </p>
-        <List>
-          <li>harasses, bullies, threatens or intimidates anyone, including comments about someone’s body or weight;</li>
-          <li>is hateful or discriminatory, sexually explicit, or sexualizes minors;</li>
-          <li>encourages self-harm, eating disorders or dangerous dieting;</li>
-          <li>is violent, illegal, or promotes illegal activity;</li>
-          <li>is spam, a scam, or an advertisement;</li>
-          <li>impersonates someone else or shares someone’s private information without permission;</li>
-          <li>infringes someone else’s intellectual property or other rights.</li>
-        </List>
-        <Sub>Reporting, blocking and enforcement</Sub>
-        <p>
-          You can report a message, a player or a squad, and block a player, from anywhere they appear in the App.
-          Once you block a player, you no longer see their messages. Usernames, bios, squad names and chat messages are
-          also checked automatically, and a person reviews reports. We aim to act on reports within 24 hours.
+          Players can only show each other what the App offers: names and crew names are picked from lists of words,
+          and crew chat is a set of ready-made phrases, emoji and reactions. Nothing you type in the App is shown to
+          another player. A crew captain can remove a member from the crew, and you can leave a crew at any time.
         </p>
         <p>
-          We may remove any Content, and warn, mute, suspend or permanently ban any account, with or without notice, if
-          we believe it breaks these terms or puts other players at risk. Repeated violations escalate. If you think we
-          got it wrong, email <A href={mail}>{CONTACT_EMAIL}</A> with your report ID, which you can find in Settings ›
-          My Reports.
-        </p>
-        <p>
-          Other players’ Content is theirs, not ours, and we do not endorse it. Only invite people you know, and never
-          share passwords, payment details or anything else you would not want a stranger to see.
+          Play fair: don’t use bots, scripts or other tricks to throw dice, check in or earn rewards, and don’t use the
+          App to bother people who haven’t chosen to play with you. Only invite people you know.
         </p>
       </Section>
 
       <Section title="Ending these terms">
         <p>
           You can stop using the App and delete your account at any time. We may suspend or end your access if you break
-          these terms, or if we stop offering the App or a feature. The sections on your Content license, the game,
-          disclaimers, limitation of liability and governing law survive the end of these terms.
+          these terms, or if we stop offering the App or a feature. The sections on the game, disclaimers, limitation of
+          liability and governing law survive the end of these terms.
         </p>
       </Section>
 
@@ -191,7 +165,7 @@ export default function StarGalleyTermsPage() {
         <p className="uppercase text-base">
           To the fullest extent the law allows, Cephalopod Studio will not be liable for any indirect, incidental,
           special, consequential or punitive damages, or for any loss of data, health, profits or goodwill, arising from
-          your use of the App or from other players’ Content. Our total liability for any claim about the App is limited
+          your use of the App or from what other players do. Our total liability for any claim about the App is limited
           to the greater of the amount you paid us for the App in the 12 months before the claim, or USD 50.
         </p>
         <p>
@@ -203,7 +177,7 @@ export default function StarGalleyTermsPage() {
       <Section title="Indemnity">
         <p>
           You agree to compensate us for claims, losses and costs (including reasonable legal fees) that come from your
-          Content or from your breach of these terms, to the extent the law allows.
+          breach of these terms, to the extent the law allows.
         </p>
       </Section>
 

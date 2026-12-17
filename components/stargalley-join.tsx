@@ -60,15 +60,29 @@ export default function StarGalleyJoin() {
 
       <Section title="How to take your seat">
         <ol className="list-decimal pl-6 space-y-2">
-          <li>Get {SG_NAME} on your iPhone.</li>
-          <li>Open the Squad tab and sign in. Logging meals never needs an account, but expeditions do.</li>
-          <li>Tap Join a Squad and enter the code{code ? ` ${code}` : ""}.</li>
+          <li>Get {SG_NAME} on your iPhone.{code ? " The download button copies your invite, so the app can find it." : ""}</li>
+          <li>Open it, choose how you want to play, try the practice day, then sign in and pick a name.</li>
+          {code ? (
+            <li>
+              Your friend&rsquo;s crew will be waiting: tap Join. If it isn&rsquo;t, pick Join a Friend&rsquo;s Crew and
+              paste the invite or type {code}.
+            </li>
+          ) : (
+            <li>Pick Join a Friend&rsquo;s Crew, then paste the invite or type the code.</li>
+          )}
         </ol>
         <p>Your crew only sees that you checked in. Your food and weight stay private on your iPhone.</p>
         <div className="flex justify-center pt-2">
           {LIVE ? (
             <a
               href={SG_APP_STORE_URL}
+              // A fresh install can't receive the link, so the code rides along on the clipboard:
+              // the app's join step has a Paste button. Not awaited; the navigation goes ahead.
+              onClick={() => {
+                // The link, not the bare code: the app can tell a link is on the
+                // clipboard before asking to read it, and offers the crew by name.
+                if (code) void navigator.clipboard.writeText(window.location.href).catch(() => {})
+              }}
               aria-label={`Download ${SG_NAME} on the App Store`}
               className={`${button} bg-primary text-primary-foreground hover:bg-primary/90`}
             >

@@ -10,7 +10,7 @@ export default function StarGalleyPrivacyPage() {
       accent="Policy"
       subtitle={
         <>
-          Effective November 5, 2026
+          Effective December 16, 2026
         </>
       }
     >
@@ -29,12 +29,13 @@ export default function StarGalleyPrivacyPage() {
       <Section title="The short version">
         <List>
           <li>Diet tracking works without an account. Your meals, weight and targets stay on your iPhone.</li>
-          <li>Apple Health data is read and written on your iPhone. We never upload your Health data and never use it for ads. A weigh-in imported from Health can count toward a squad bonus, and only a yes-or-no “weighed in” leaves your device.</li>
+          <li>Apple Health data is read and written on your iPhone. We never upload your Health data and never use it for ads. A weigh-in imported from Health can count toward a crew bonus, and only a yes-or-no “weighed in” leaves your device.</li>
           <li>
-            An account is optional and only needed to play with a squad. It stores an email address, a username and
-            what you do in your squads. Squad chat is checked automatically for abuse.
+            An account is optional and only needed to play with a crew. It stores an email address, the name you pick
+            from the app’s list, and what you do in your crews. Players never see anything another player typed: chat is
+            a set of ready-made phrases.
           </li>
-          <li>You choose, squad by squad, whether to share any diet numbers. Every share setting starts off.</li>
+          <li>You choose, crew by crew, whether to share any diet numbers. Every share setting starts off.</li>
           <li>
             AI meal logging (premium) sends the text or photo you submit to Google’s Gemini to estimate nutrition,
             unless Apple’s on-device model can handle it.
@@ -72,9 +73,9 @@ export default function StarGalleyPrivacyPage() {
           weighed in on a given day. We never upload your weight or any other Health value to our servers, never use
           Health data for advertising or marketing, and never sell it or give it to advertisers or data brokers. One
           thing derived from Health does leave your device: a weigh-in imported from Apple Health counts toward the
-          squad weigh-in bonus, so if you have an account, the app records a yes-or-no “weighed in that day” flag on our
+          crew weigh-in bonus, so if you have an account, the app records a yes-or-no “weighed in that day” flag on our
           servers. The weight itself, and every other Health value, stays on your device. The weight-change stat you
-          can share with a squad uses only weigh-ins you entered in the app, never ones imported from Apple Health.
+          can share with a crew uses only weigh-ins you entered in the app, never ones imported from Apple Health.
         </p>
         <p>
           You can change or withdraw Health access at any time in the Health app (Sharing › Apps) or in iOS Settings.
@@ -83,46 +84,46 @@ export default function StarGalleyPrivacyPage() {
 
       <Section title="If you create an account">
         <p>
-          Squads and expeditions need an account. Signing in is optional, and the tracker works the same without it.
+          Crews and expeditions need an account. Signing in is optional, and the tracker works the same without it.
           With an account, we store the following with Google Firebase:
         </p>
         <List>
           <li>
-            <strong className="text-foreground">Sign-in:</strong> your email address and password, handled by Firebase
-            Authentication. We never see your password.
+            <strong className="text-foreground">Sign-in:</strong> your email address and password, or your Sign in with
+            Apple account (with the email address Apple shares, which can be a private relay address), handled by
+            Firebase Authentication. We never see your password.
           </li>
           <li>
-            <strong className="text-foreground">Public profile:</strong> your username, the character art you pick, and an
-            optional bio. Your real name, email, weight, goals and food log are never part of your profile.
+            <strong className="text-foreground">Public profile:</strong> your name, made of two words from the app’s list
+            and a number (such as “EmberFox42”), and the character art you pick. Your real name, email, weight, goals and
+            food log are never part of your profile.
           </li>
           <li>
-            <strong className="text-foreground">Squad play:</strong> the squads you belong to and their names, your seat,
+            <strong className="text-foreground">Crew play:</strong> the crews you belong to and their names (also picked
+            from the app’s list), your seat,
             your time zone, the days you checked in, whether you weighed in that day (yes or no), your streak, your dice
             throws, expedition progress, and the invites you create.
           </li>
           <li>
-            <strong className="text-foreground">Chat:</strong> the messages you send in squad chat and the reactions you
-            add.
-          </li>
-          <li>
-            <strong className="text-foreground">Safety:</strong> the reports you file, the players you block, and any
-            moderation records about your account (see below).
+            <strong className="text-foreground">Chat:</strong> the ready-made phrases you send in crew chat (which phrase,
+            and the crewmate it names, if any) and the reactions you add. There is no way to type a message.
           </li>
           <li>
             <strong className="text-foreground">Notifications:</strong> a push token for each device, so we can deliver
-            chat and game notifications through Firebase Cloud Messaging. The daily reminder before your squad’s roll is
-            scheduled on your device and stores nothing on our servers.
+            chat, cheers, game notifications and a once-a-day note when crewmates check in, through Firebase Cloud
+            Messaging. You can turn each kind off for each crew. The daily reminder before your crew’s roll is scheduled
+            on your device and stores nothing on our servers.
           </li>
         </List>
-        <Sub>What your squadmates see</Sub>
+        <Sub>What your crewmates see</Sub>
         <p>
-          Members of a squad see each other’s username, character art and bio, who has checked in today, chat
-          messages, and whatever you have chosen to share with that squad.
+          Members of a crew see each other’s name and character art, who has checked in, the phrases and reactions in
+          the crew’s chat, and whatever you have chosen to share with that crew.
         </p>
         <Sub>Shared stats (off unless you turn them on)</Sub>
         <p>
-          For each squad, you can choose to share any of these. All of them start off, and the setting is separate for
-          every squad:
+          For each crew, you can choose to share any of these. All of them start off, and the setting is separate for
+          every crew:
         </p>
         <List>
           <li>your adherence over the last 7 days (the percent of logged days at or under your target);</li>
@@ -132,23 +133,21 @@ export default function StarGalleyPrivacyPage() {
             your weight progress, shared only as the change since you started and never as your weight. It uses only
             weigh-ins you entered in the app, never ones from Apple Health;
           </li>
-          <li>today’s food log (up to 30 food names with their calories).</li>
+          <li>
+            today’s food log: up to 30 items with their calories. An item’s name is shown only if it is a food from the
+            app’s own list. Anything you typed, or that AI meal logging described, shows to your crewmates as
+            “Custom”, and its name never leaves your iPhone.
+          </li>
         </List>
-        <p>When you turn a setting off, the app stops sending that information to the squad.</p>
+        <p>When you turn a setting off, the app stops sending that information to the crew.</p>
       </Section>
 
-      <Section title="Moderation">
+      <Section title="Nothing typed between players">
         <p>
-          To keep squads safe, usernames, bios, squad names and chat messages are checked automatically by Google’s
-          Gemini model, running on Google Cloud Vertex AI for us. Usernames are checked before they are saved; chat
-          messages are checked just after they are posted. If the check flags something, we keep the first 120
-          characters, the reason and the sender’s account ID in a review queue. Content that breaks the rules can be
-          removed, and repeated violations add strikes to an account, leading to a mute, suspension or ban.
-        </p>
-        <p>
-          When you report a message, a player or a squad, we receive the report, the reason you gave, and a reference to
-          what you reported, and a person at Cephalopod Studio reviews it. You can follow your reports in Settings › My
-          Reports.
+          Everything players show each other comes from lists built into the app: names are two words and a number,
+          crew names are two words, and chat is a set of ready-made phrases and emoji. Because nobody can send anyone
+          else their own words, we do not scan, review or moderate messages, and there are no reports or strikes. A crew
+          captain can still remove a member from the crew, and anyone can leave a crew at any time.
         </p>
       </Section>
 
@@ -193,7 +192,7 @@ export default function StarGalleyPrivacyPage() {
       <Section title="Analytics and crash reports">
         <p>
           We use Firebase Analytics to count a few milestones, such as finishing onboarding, logging a first meal, the
-          first check-in, creating a squad and sending an invite. These events carry no health values. We also use
+          first check-in, creating a crew and sending an invite. These events carry no health values. We also use
           Firebase Crashlytics to receive crash reports. A report includes the device model, iOS version, app version
           and what the app was doing when it crashed. We use them to fix bugs and improve the app.
         </p>
@@ -215,7 +214,7 @@ export default function StarGalleyPrivacyPage() {
         <List>
           <li>
             <strong className="text-foreground">Google</strong> (Firebase Authentication, Cloud Firestore, Cloud
-            Functions, Cloud Messaging, Analytics, Crashlytics, AI Logic, Vertex AI and AdMob):{" "}
+            Functions, Cloud Messaging, Analytics, Crashlytics, AI Logic and AdMob):{" "}
             <A href="https://policies.google.com/privacy">Google Privacy Policy</A>,{" "}
             <A href="https://firebase.google.com/support/privacy">Firebase privacy</A>.
           </li>
@@ -241,7 +240,7 @@ export default function StarGalleyPrivacyPage() {
 
       <Section title="Where your information is stored">
         <p>
-          Account and squad data is stored on Google Cloud in the United States. If you live elsewhere, your
+          Account and crew data is stored on Google Cloud in the United States. If you live elsewhere, your
           information is transferred to the United States and processed there, with the safeguards our providers offer,
           such as the EU Standard Contractual Clauses.
         </p>
@@ -251,7 +250,7 @@ export default function StarGalleyPrivacyPage() {
         <p>Where the GDPR or similar laws apply, we rely on:</p>
         <List>
           <li>
-            <strong className="text-foreground">Providing the app you asked for</strong>: your account, squads, chat,
+            <strong className="text-foreground">Providing the app you asked for</strong>: your account, crews, chat,
             subscriptions and AI meal logging;
           </li>
           <li>
@@ -259,15 +258,15 @@ export default function StarGalleyPrivacyPage() {
             notifications, personalized ads and tracking. You can withdraw consent at any time;
           </li>
           <li>
-            <strong className="text-foreground">Our legitimate interests</strong>: keeping squads safe through
-            moderation, fixing crashes, and understanding which parts of the app are used;
+            <strong className="text-foreground">Our legitimate interests</strong>: fixing crashes and understanding
+            which parts of the app are used;
           </li>
           <li>
             <strong className="text-foreground">Legal obligations</strong>, where they apply.
           </li>
         </List>
         <p>
-          Your diet and Health data are sensitive. We process them on your device, and anything you share with a squad
+          Your diet and Health data are sensitive. We process them on your device, and anything you share with a crew
           leaves the device only because you turned that setting on.
         </p>
       </Section>
@@ -275,16 +274,10 @@ export default function StarGalleyPrivacyPage() {
       <Section title="How long we keep it">
         <List>
           <li>On-device data stays until you reset it in Settings or delete the app.</li>
-          <li>Account and squad data stays until you delete your account.</li>
+          <li>Account and crew data stays until you delete your account.</li>
           <li>
             Our database backups expire automatically after 14 days, so deleted data can remain in a backup for up to
             that long.
-          </li>
-          <li>
-            Reports, moderation review records and moderation action logs are deleted automatically 60 days after they
-            are created. A report still awaiting review is kept until it is reviewed, and never longer than 90 days.
-            The one exception is the record of an active restriction on an account (a mute, suspension or ban), which
-            we keep until the restriction ends or the account is deleted.
           </li>
           <li>Analytics data is kept for 2 months.</li>
           <li>
@@ -297,19 +290,15 @@ export default function StarGalleyPrivacyPage() {
       <Section title="Deleting your account">
         <p>
           You can delete your account in the app: Settings › Account › Delete Account. This deletes your profile and
-          all of your user data: your username (which is released), today’s dice, invites, strikes, shared stats,
-          reactions, readiness, and your sign-in account. It also deletes squads you created where you were the only
-          human. A squad you created that still has other members passes to another member.
+          all of your user data: your name (which is released), today’s dice, invites, shared stats, reactions,
+          readiness, and your sign-in account. It also deletes crews you created where you were the only human. A crew
+          you created that still has other members passes to another member.
         </p>
-        <p>Some things are anonymized rather than deleted, so squads and safety records stay intact:</p>
+        <p>Some things are anonymized rather than deleted, so crews stay intact:</p>
         <List>
           <li>
-            Chat messages you wrote stay in the squad, shown as “Deleted player”, with no link to your account. System
-            lines that named you say “Deleted player” too.
-          </li>
-          <li>
-            Moderation records (reports, queue items and actions) are kept with your user ID replaced by
-            “deleted-account”.
+            Phrases you sent stay in the crew’s chat, shown as from “Deleted player”, with no link to your account.
+            Phrases that named you no longer name anyone, and system lines that named you say “Deleted player”.
           </li>
           <li>Past game results stay under a seat identifier that no longer links to anyone.</li>
         </List>
@@ -352,7 +341,7 @@ export default function StarGalleyPrivacyPage() {
       <Section title="Security">
         <p>
           Information is encrypted in transit, and our database is protected by access rules that let only you and your
-          squads read your data. No system is perfectly secure, but we take reasonable steps to protect what we hold.
+          crews read your data. No system is perfectly secure, but we take reasonable steps to protect what we hold.
         </p>
       </Section>
 
