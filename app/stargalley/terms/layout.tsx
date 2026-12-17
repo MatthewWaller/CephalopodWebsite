@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: "Terms of Use - Star Galley",
-  description: "The terms of use for Star Galley, including subscriptions and squad chat.",
+  description: "The terms of use for Star Galley, including subscriptions and crew chat.",
 }
 
 export default function StarGalleyTermsLayout({ children }: { children: React.ReactNode }) {

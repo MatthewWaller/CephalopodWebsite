@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 
 const title = "Star Galley: a calorie tracker and a sci-fi adventure"
 const description =
-  "Log meals privately, check in each day, and roll dice with your squad on a space expedition. What you eat never moves the dice. Showing up does."
+  "Log meals privately, check in each day, and roll dice with your crew on a space expedition. What you eat never moves the dice. Showing up does."
 
 export const metadata: Metadata = {
   title,
